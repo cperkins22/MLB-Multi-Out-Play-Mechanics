@@ -1,0 +1,18 @@
+Attribute,Description,Python Type,Measurement Scale,Non-Null Count,Missing %,Unique Values
+game_date,Calendar date of the game,datetime64[ns],Interval,25000,0.00%,1324
+release_speed,Pitch velocity measured out of the pitcher's hand (mph),float64,Ratio,24988,0.05%,385
+release_spin_rate,Rotational spin rate of the pitch (rpm),float64,Ratio,24871,0.52%,2162
+pitch_type,"Categorical pitch classification code (e.g., FF, SL, SI, CH)",object,Nominal,24988,0.05%,16
+events,"Primary recorded outcome of the play (e.g., grounded_into_double_play)",object,Nominal,25000,0.00%,12
+description,Unstructured text summary of the play and defensive actions,object,Nominal (Text),25000,0.00%,6
+launch_speed,Exit velocity of the batted ball off the bat (mph),float64,Ratio,24154,3.38%,808
+launch_angle,Vertical launch angle of the batted ball (degrees),float64,Interval,24157,3.37%,162
+hc_x,Horizontal hit coordinate on the field visual diagram,float64,Ratio (Coordinates),24247,3.01%,6560
+hc_y,Vertical hit coordinate on the field visual diagram,float64,Ratio (Coordinates),24247,3.01%,5501
+balls,Current ball count on the batter during the pitch (0-3),int64,Ordinal,25000,0.00%,4
+strikes,Current strike count on the batter during the pitch (0-2),int64,Ordinal,25000,0.00%,3
+outs_when_up,Pre-existing outs recorded in the half-inning before the play (0-1),int64,Ordinal,25000,0.00%,2
+inning,Current inning of the game (1 through 9+),int64,Ordinal,25000,0.00%,16
+stand,The handedness of the batter (L or R),object,Binary,25000,0.00%,2
+p_throws,The handedness of the pitcher (L or R),object,Binary,25000,0.00%,2
+if_fielding_alignment,The current defensive alignment of the infield players,object,Nominal,24901,0.40%,4
